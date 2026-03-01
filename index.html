@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Port<span>Folio</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">DIVYASHREE P</span></h1>
+            <p class="typewriter">Building Digital Experiences That <span class="accent">Make an Impact</span></p>
+            <p class="summary">A passionate web developer specializing in creating seamless, user-centric applications with modern technologies.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn primary">View My Work</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <h3>My Background</h3>
+                <p>I am a dedicated Web Development enthusiast with hands-on experience in building responsive websites and web applications 
+                    using modern technologies. As a fresher, I bring strong problem-solving skills, a growth mindset,
+                     and the ability to quickly adapt to new tools and frameworks. I am passionate about creating clean, efficient, 
+                     and scalable digital solutions that enhance user experience and deliver measurable impact.</p>
+            </div>
+            <div class="about-details">
+                <div class="detail-card">
+                    <h4><i class="fas fa-graduation-cap"></i> Education</h4>
+                    <p>Currently pursuing a Bachelor's degree in Computer Science 
+                        with a strong interest in web development and modern technologies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <i class="fab fa-html5"></i>
+                <h3>Frontend</h3>
+                <p>HTML, CSS,Javascript, React</p>
+            </div>
+            <div class="skill-category">
+                <i class="fas fa-server"></i>
+                <h3>Backend</h3>
+                <p>Node.js, Python</p>
+            </div>
+            <div class="skill-category">
+                <i class="fas fa-database"></i>
+                <h3>Database</h3>
+                <p>MongoDB, MySQL</p>
+            </div>
+            <div class="skill-category">
+                <i class="fas fa-tools"></i>
+                <h3>Tools</h3>
+                <p>Git, VS Code, Figma</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>StopWatch web Application</h3>
+                    <p>A fully functional stopwatch application built using HTML, CSS, and JavaScript that enables users to track time intervals with precision. 
+                        The application includes start, pause, reset, and lap time recording features. It </p>
+                    <div class="tech-stack">
+                        <span>HTML</span> <span>CSS</span> <span>Javascript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/divyashreep1215/PRODIGY_WD_02"><i class="fab fa-github"></i></a>
+                        <a href="https://glittery-centaur-95b758.netlify.app/"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+            </div>
+             <div class="project-grid">
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Tic Tac Toe web Application</h3>
+                    <p>A simple and interactive Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
+                      This project demonstrates core front-end development concepts and game logic implementation.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span> <span>CSS</span> <span>Javascript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/divyashreep1215/PRODIGY_WD_03"><i class="fab fa-github"></i></a>
+                        <a href="https://famous-dusk-389c55.netlify.app/"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+            </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <form class="contact-form">
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Message" rows="5" required></textarea>
+                <button type="submit" class="btn primary">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:your@email.com">divyashreep2004@gmail.com</a></p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Divyashree P. Designed with passion.</p>
+    </footer>
+
+    <button id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
